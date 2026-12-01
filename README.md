@@ -42,6 +42,8 @@ Each skill activates in one of two ways, shown in the **How to use** column:
 
 Skills are grouped by the kind of work they help with. Skills by Emil Kowalski and Paul Bakaus (Impeccable) are included under their open-source licenses; see [NOTICES.md](NOTICES.md).
 
+The motion and design-engineering skills by [Emil Kowalski](https://github.com/emilkowalski/skills) (MIT) and [Impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus (Apache-2.0) are part of **TDP Community Skills**, browsable at [designproject.io/community/skills](https://designproject.io/community/skills). Their instructions are unchanged; The Design Project adds a notes section to each one that points to related skills in this library, plus attribution. Run `python3 scripts/apply-tdp-layer.py` after refreshing one from upstream. Details in [NOTICES.md](NOTICES.md).
+
 ### Brand
 
 Identity, type, color and decks.
